@@ -16,7 +16,7 @@ enum Direction
 };
 vector<pair<Direction, int>> V;
 
-int func(pair<int, int> & current, pair<int, int> & before) {
+int makePolygon(pair<int, int> & current, pair<int, int> & before) {
     int dist;
     
     if (current.X == before.X) {
@@ -48,10 +48,10 @@ int main() {
     while(--K) {
         pair<int, int> current;
         cin >> current.X >> current.Y;
-        timeNeededToFinish += func(current, before);
+        timeNeededToFinish += makePolygon(current, before);
     }
 
-    timeNeededToFinish += func(start, before);
+    timeNeededToFinish += makePolygon(start, before);
     
     for (int i = 0; i < 5; i++) {
         int timePassed;
