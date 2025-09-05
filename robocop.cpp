@@ -29,7 +29,7 @@ int makePolygon(pair<int, int> & current, pair<int, int> & before) {
         dist = abs(current.X - before.X);
         if (current.X > before.X) V.push_back({RIGHT, dist});
         else V.push_back({LEFT, dist});
-    }
+    }   
     
     before = current;
 
