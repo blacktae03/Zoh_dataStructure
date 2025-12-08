@@ -1,9 +1,9 @@
-#include <functional>  // ï¿½Ì°ï¿½ ï¿½ï¿½ï¿½ï¿½Ø¾ï¿½ functionï¿½ï¿½ ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ ï¿½Ñ±ï¿½ ï¿½ï¿½ ï¿½Ö¾ï¿½ï¿½.
+#include <functional>  // ÀÌ°É »ç¿ëÇØ¾ß functionÀ» º¯¼ö·Î ³Ñ±æ ¼ö ÀÖ¾î¿ä.
 #include <bits/stdc++.h>
 #define  allout(MSG,X)   std::cout<<"\n"<<MSG<<" ";for(auto w:X)std::cout<<w<<", "
 using namespace std ;
 
-#define N 100000000  // ï¿½Ýºï¿½È½ï¿½ï¿½ , 1ï¿½ï¿½ ï¿½ï¿½
+#define N 100000000  // ¹Ýº¹È½¼ö , 1¾ï ¹ø
 #define M 10000
 
 vector<int> vi ;
@@ -30,7 +30,7 @@ int main(){
     for(int i= 0; i < N ; i++) { vi.push_back(i); arr[i]=i ;}
 
     cout << "\n   Repeats N = " << N ;
-    cout << "\n   for( ), while( ) ï¿½Óµï¿½ ï¿½ï¿½  \n" ;
+    cout << "\n   for( ), while( ) ¼Óµµ ºñ±³  \n" ;
     mybegin = chrono::system_clock::now();
     for (i = 0; i < N; ++i) arr[i]= arr[i]+i ;
     myend   = chrono::system_clock::now();

@@ -3,6 +3,7 @@
 // 2022. 11월 11일에 3차 수정함.
 
 #include <bits/stdc++.h>
+#include <random>
 using namespace std;
 using namespace chrono;
 
